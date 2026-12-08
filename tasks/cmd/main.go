@@ -4,7 +4,7 @@ import (
 	"fmt"
 	auth "auth/token"
 )
-// hello 
+// hello world
 func main(){
 	fmt.Println(auth.Add(1,2))
 }
