@@ -7,4 +7,5 @@ import (
 
 func main(){
 	fmt.Println(auth.Add(1,2))
+	fmt.Println(auth.Add(1,2))
 }
